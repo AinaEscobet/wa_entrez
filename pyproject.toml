@@ -1,36 +1,12 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "wa_entrez"
-version = "0.1.0"
-description = "Lightweight Entrez-compatible client designed for WebAssembly environments"
+name = "wa-entrez"
+version = "1.0.0"
+description = "Custom Entrez-like library for Pyodide"
+authors = [{ name="AinaEscobet" }]
 readme = "README.md"
-requires-python = ">=3.9"
-license = { file = "LICENSE.txt" }
-
-authors = [
-  { name = "Aina Escobet", email = "ainaescobet@gmail.com" }
-]
-
-classifiers = [
-  "Development Status :: 3 - Alpha",
-  "Intended Audience :: Science/Research",
-  "Topic :: Scientific/Engineering :: Bio-Informatics",
-  "Programming Language :: Python :: 3",
-  "Programming Language :: Python :: 3 :: Only",
-]
-
-dependencies = []
-
-[project.optional-dependencies]
-dev = ["check-manifest", "pytest", "coverage"]
-
-[project.urls]
-Homepage = "https://github.com/<your-user>/wa_entrez"
-Source = "https://github.com/<your-user>/wa_entrez"
-Issues = "https://github.com/<your-user>/wa_entrez/issues"
-
-[tool.setuptools.packages.find]
-where = ["src"]
+requires-python = ">=3.8"
+dependencies = ["biopython"]
